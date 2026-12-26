@@ -78,4 +78,9 @@ A full-stack Job Portal web application that connects job seekers with recruiter
 ---
 
 **JobConnect – Connecting Talent with Opportunities.**
+# JobConnect
+
+A job portal connecting job seekers and recruiters.
+
+🌐 **Live Website:** https://jobconnect-production-4e7ce03c.up.railway.app
 
