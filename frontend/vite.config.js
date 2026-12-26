@@ -23,7 +23,12 @@ export default defineConfig({
         seekerDashboard: resolve(root, 'seeker/dashboard.html'),
         seekerJobDetails: resolve(root, 'seeker/job-details.html'),
         seekerJobs: resolve(root, 'seeker/jobs.html'),
-        seekerProfile: resolve(root, 'seeker/profile.html')
+        seekerProfile: resolve(root, 'seeker/profile.html'),
+        recruiterApplicants: resolve(root, 'recruiter/applicants.html'),
+        recruiterDashboard: resolve(root, 'recruiter/dashboard.html'),
+        recruiterMyJobs: resolve(root, 'recruiter/my-jobs.html'),
+        recruiterPostJob: resolve(root, 'recruiter/post-job.html'),
+        recruiterProfile: resolve(root, 'recruiter/profile.html')
       }
     }
   }
