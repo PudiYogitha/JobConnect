@@ -1,4 +1,4 @@
-const API_URL = const API_URL = 'https://jobconnect-production-2ffd948e.up.railway.app/api';
+const API_URL = 'https://jobconnect-production-2ffd948e.up.railway.app/api';
 export async function api(path, options = {}) {
     const token = localStorage.getItem('jobconnect_token');
     const response = await fetch(`${API_URL}${path}`, { ...options, headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}), ...(options.headers || {}) } });
