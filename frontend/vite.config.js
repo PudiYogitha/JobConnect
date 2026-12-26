@@ -1,3 +1,10 @@
 import { defineConfig } from 'vite';
 
-export default defineConfig({ server: { port: 5173 } });
+export default defineConfig({
+  preview: {
+    host: '0.0.0.0',
+    allowedHosts: [
+      'jobconnect-production-4e7ce03c.up.railway.app'
+    ]
+  }
+});
